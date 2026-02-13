@@ -1,0 +1,3 @@
+cd book-frontend
+npm run start
+click local host 3000

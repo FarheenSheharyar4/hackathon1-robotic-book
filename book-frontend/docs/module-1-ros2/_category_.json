@@ -1,0 +1,12 @@
+{
+  "label": "Module 1: The Robotic Nervous System (ROS 2)",
+  "position": 2,
+  "description": "Understand robot middleware fundamentals and build Python-based ROS 2 agents that communicate via topics, services, and actions on a URDF-described humanoid robot. Skills: Set up a ROS 2 workspace, create pub/sub nodes with rclpy, implement service and action servers, define humanoid URDF, launch multi-node systems.",
+  "link": {
+    "type": "generated-index"
+  },
+  "customProps": {
+    "prerequisites": ["Python programming fundamentals", "Basic Linux command line"],
+    "module_number": 1
+  }
+}

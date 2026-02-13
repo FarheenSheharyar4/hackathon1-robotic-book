@@ -1,0 +1,12 @@
+{
+  "label": "Module 3: The AI-Robot Brain (NVIDIA Isaac)",
+  "position": 4,
+  "description": "Leverage NVIDIA Isaac Sim for photorealistic simulation, generate synthetic training data, implement perception pipelines with Isaac ROS, and deploy autonomous navigation using Nav2 with sim-to-real transfer techniques. Skills: Set up Isaac Sim, generate synthetic datasets, build perception pipelines, configure Nav2 navigation, apply sim-to-real transfer.",
+  "link": {
+    "type": "generated-index"
+  },
+  "customProps": {
+    "prerequisites": ["module-2-simulation/02-gazebo-physics-environments", "module-2-simulation/03-sensor-simulation"],
+    "module_number": 3
+  }
+}

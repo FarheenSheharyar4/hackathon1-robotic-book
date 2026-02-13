@@ -1,0 +1,12 @@
+{
+  "label": "Module 2: The Digital Twin (Gazebo & Unity)",
+  "position": 3,
+  "description": "Create physics-accurate simulated environments for testing robot behavior, and model sensors (LiDAR, depth camera, IMU) that generate realistic data streams for ROS 2 nodes. Skills: Build Gazebo worlds, configure physics models, simulate sensors, bridge data via ros_gz_bridge, visualize in Unity.",
+  "link": {
+    "type": "generated-index"
+  },
+  "customProps": {
+    "prerequisites": ["module-1-ros2/03-nodes-topics-services", "module-1-ros2/05-urdf-humanoid-description"],
+    "module_number": 2
+  }
+}

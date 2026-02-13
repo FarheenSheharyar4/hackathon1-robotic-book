@@ -1,0 +1,41 @@
+/**
+ * Physical AI & Humanoid Robotics Textbook
+ * Custom theme overrides for Infima CSS framework.
+ */
+
+:root {
+  --ifm-color-primary: #1a73e8;
+  --ifm-color-primary-dark: #1765d0;
+  --ifm-color-primary-darker: #165fc5;
+  --ifm-color-primary-darkest: #124ea2;
+  --ifm-color-primary-light: #2d80ec;
+  --ifm-color-primary-lighter: #3887ed;
+  --ifm-color-primary-lightest: #5c9df1;
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #4da3ff;
+  --ifm-color-primary-dark: #2e92ff;
+  --ifm-color-primary-darker: #1f89ff;
+  --ifm-color-primary-darkest: #006fe0;
+  --ifm-color-primary-light: #6cb4ff;
+  --ifm-color-primary-lighter: #7bbcff;
+  --ifm-color-primary-lightest: #b3d9ff;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Improve readability for long-form textbook content */
+.markdown {
+  max-width: 800px;
+}
+
+.markdown h2 {
+  margin-top: 2.5rem;
+}
+
+.markdown h3 {
+  margin-top: 1.8rem;
+}

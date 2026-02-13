@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch:*)",
+      "Bash(pwsh:*)",
+      "Bash(where powershell)",
+      "Bash(where:*)",
+      "Bash(powershell.exe -NoProfile -ExecutionPolicy Bypass -File \".specify/scripts/powershell/create-new-feature.ps1\" -Json -Number 11 -ShortName \"textbook-structure\" \"Define complete structural layout of AI-native textbook for Physical AI and Humanoid Robotics course\")",
+      "Bash(powershell.exe -NoProfile -ExecutionPolicy Bypass -File \".specify/scripts/powershell/setup-plan.ps1\" -Json)",
+      "Bash(powershell.exe -NoProfile -ExecutionPolicy Bypass -File \".specify/scripts/powershell/update-agent-context.ps1\" -AgentType claude)",
+      "Bash(powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \"& { $script = ''.specify/scripts/powershell/check-prerequisites.ps1''; if \\(Test-Path $script\\) { & $script -Json } else { Write-Host ''Script not found'' } }\")",
+      "Bash(powershell -ExecutionPolicy Bypass -File:*)",
+      "Bash(dir /b \"C:\\\\Users\\\\farooq\\\\Desktop\\\\hackathon\\\\Robotic-book\\\\book-frontend\\\\docs\\\\module-1-ros2\"\")",
+      "Bash(dir /b \"C:\\\\Users\\\\farooq\\\\Desktop\\\\hackathon\\\\Robotic-book\\\\book-frontend\\\\docs\\\\module-2-simulation\"\")",
+      "Bash(dir /b \"C:\\\\Users\\\\farooq\\\\Desktop\\\\hackathon\\\\Robotic-book\\\\book-frontend\\\\docs\\\\module-3-isaac\"\")",
+      "Bash(dir /b \"C:\\\\Users\\\\farooq\\\\Desktop\\\\hackathon\\\\Robotic-book\\\\book-frontend\\\\docs\\\\module-4-vla-capstone\"\")",
+      "Bash(npm run build:*)"
+    ]
+  }
+}

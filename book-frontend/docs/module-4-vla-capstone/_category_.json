@@ -1,0 +1,12 @@
+{
+  "label": "Module 4: Vision-Language-Action & Autonomous Humanoid",
+  "position": 5,
+  "description": "Build a conversational, autonomous humanoid robot that processes voice commands, reasons with LLMs, perceives through multimodal sensors, and executes complex action sequences in simulation. Skills: Implement voice-to-action pipeline, build LLM cognitive planning, fuse multimodal perception, create full autonomous humanoid demo.",
+  "link": {
+    "type": "generated-index"
+  },
+  "customProps": {
+    "prerequisites": ["module-3-isaac/03-isaac-ros-perception", "module-3-isaac/04-navigation-path-planning"],
+    "module_number": 4
+  }
+}
